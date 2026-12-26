@@ -1,0 +1,169 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>TajerBox | متجرك الإلكتروني من غير تعقيد</title>
+  <meta name="description" content="اعمل متجرك من الموبايل، وعملاؤك يطلبوا من غير تسجيل، ومن غير عمولة على مبيعاتك.">
+  <link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@400;600;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="wrap nav">
+    <a class="logo" href="#">TajerBox</a>
+    <nav>
+      <a href="#pains">هيفيدك إزاي</a>
+      <a href="#steps">إزاي بيشتغل</a>
+      <a href="#features">المميزات</a>
+      <a class="btn small" href="#join">سجّل اهتمامك</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="wrap chaos" id="chaos">
+      <h1>من زحمة الرسايل لبوكس مترتب</h1>
+      <p>بدل ما تلمّ بيانات الطلب من الشات، العميل يطلب من متجرك ويوصلك كامل.</p>
+      <div class="stage" id="stage">
+        <span class="bubble">بكام ده؟</span><span class="bubble">فيه مقاس L؟</span>
+        <span class="bubble">الشحن للفيوم كام؟</span><span class="bubble">حولتلك، شوفت؟</span>
+        <span class="bubble">العنوان أهو</span><span class="bubble">لسه موجود؟</span>
+        <div class="ticket"><strong>طلب جديد</strong><br>المنتج والمقاس، الاسم والموبايل، العنوان والشحن</div>
+        <div class="box">TajerBox</div>
+      </div>
+      <div class="actions"><button type="button" class="btn" id="pack" aria-pressed="false">شوف الفرق</button><a class="btn ghost" href="#join">سجّل اهتمامك</a></div>
+    </section>
+
+    <section class="wrap hero">
+      <div>
+        <h2>اعمل متجرك التجريبي دلوقتي</h2>
+        <div class="fields">
+          <label for="shopName">اسم محلك</label><input id="shopName" maxlength="24" placeholder="مثلاً: بيت العطور">
+          <label for="prodName">اسم منتج بتبيعه</label><input id="prodName" maxlength="30" placeholder="مثلاً: برفان عود">
+          <label for="prodPrice">سعره بالجنيه</label><input id="prodPrice" type="number" min="1" inputmode="numeric" placeholder="450">
+        </div>
+        <p class="note">اشتراك ثابت، ومن غير عمولة على مبيعاتك.</p>
+      </div>
+
+      <div class="demo">
+        <div class="cats" role="group" aria-label="نوع النشاط">
+          <button type="button" data-cat="clothes" aria-pressed="true">ملابس</button>
+          <button type="button" data-cat="electronics" aria-pressed="false">إلكترونيات</button>
+          <button type="button" data-cat="perfume" aria-pressed="false">عطور</button>
+          <button type="button" data-cat="food" aria-pressed="false">أكل ومخبوزات</button>
+        </div>
+        <div class="store" id="store">
+          <div class="store-head" id="shopTitle">محلك هنا</div>
+          <div class="pic" id="pic" aria-hidden="true">👕</div>
+          <div class="info"><strong id="pname">تيشيرت قطن</strong><span class="price" id="pprice">250 جنيه</span></div>
+          <div class="sizes" id="options" role="group" aria-label="الاختيارات"></div>
+          <button type="button" class="buy" id="buy">اطلب دلوقتي</button>
+          <p class="msg" id="demoMsg" aria-live="polite"></p>
+        </div>
+        <div class="inbox" aria-live="polite">
+          <strong>شاشتك كتاجر</strong>
+          <ul id="inbox"><li class="empty">اطلب من المتجر وشوف الطلب بيوصلك إزاي.</li></ul>
+        </div>
+        <div class="swatches" role="group" aria-label="جرّب لون متجرك">
+          <span>جرّب لون متجرك</span>
+          <button type="button" data-color="#2743c4" style="--c:#2743c4" aria-label="أزرق" aria-pressed="true"></button>
+          <button type="button" data-color="#0f766e" style="--c:#0f766e" aria-label="أخضر" aria-pressed="false"></button>
+          <button type="button" data-color="#b4235a" style="--c:#b4235a" aria-label="نبيتي" aria-pressed="false"></button>
+        </div>
+      </div>
+    </section>
+
+    <section class="wrap" id="pains">
+      <h2>إيه أكتر حاجة بتتعبك؟</h2>
+      <div class="chips" role="group" aria-label="مشاكل البيع">
+        <button type="button" data-pain="messages" aria-pressed="true">نفس الأسئلة في الرسايل</button>
+        <button type="button" data-pain="lost" aria-pressed="false">طلبات بتتوه</button>
+        <button type="button" data-pain="stock" aria-pressed="false">ببيع حاجة خلصت</button>
+        <button type="button" data-pain="proof" aria-pressed="false">متابعة التحويلات</button>
+      </div>
+      <div class="compare" aria-live="polite">
+        <div><h3>دلوقتي</h3><p id="before"></p></div>
+        <div class="after"><h3>مع TajerBox</h3><p id="after"></p></div>
+      </div>
+    </section>
+
+    <section class="band" id="time">
+      <div class="wrap">
+        <h2>الرسايل بتاخد منك قد إيه؟</h2>
+        <label for="orders">طلبات في اليوم: <output id="ordersOut"></output></label>
+        <input id="orders" type="range" min="1" max="60" value="10">
+        <label for="mins">دقايق الرسايل في كل طلب: <output id="minsOut"></output></label>
+        <input id="mins" type="range" min="1" max="20" value="6">
+        <p class="big" id="hours" aria-live="polite"></p>
+        <p class="note">الحساب من أرقامك إنت، على 30 يوم. المتجر بيقلل الأسئلة المتكررة، بس مش هيلغي الرسايل كلها.</p>
+      </div>
+    </section>
+
+    <section class="band" id="steps">
+      <div class="wrap">
+        <h2>من الصفحة للمتجر في 3 خطوات</h2>
+        <ol class="steps">
+          <li><h3>اختار التصميم</h3><p>تصميم جاهز، وتضيف اللوجو واللون.</p></li>
+          <li><h3>ضيف منتجاتك</h3><p>صورة وسعر، والاختيارات اللي تناسب منتجك.</p></li>
+          <li><h3>ابعت اللينك</h3><p>حطه في البايو أو البوست واستقبل الطلبات.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="wrap" id="features">
+      <h2>اللي محتاجه عشان تبيع</h2>
+      <dl class="features">
+        <div><dt>شراء من غير Login</dt><dd>اسم وموبايل وعنوان وخلاص.</dd></div>
+        <div><dt>مخزون لكل اختيار</dt><dd>مقاس أو لون أو حجم، اللي خلص يقفل لوحده.</dd></div>
+        <div><dt>شحن حسب المحافظة</dt><dd>العميل يشوف الإجمالي قبل ما يأكد.</dd></div>
+        <div><dt>دفع زي ما يناسبك</dt><dd>عند الاستلام، أو تحويل على حسابك مع رفع اسكرين تراجعه بنفسك.</dd></div>
+      </dl>
+    </section>
+
+    <section class="wrap" id="why">
+      <h2>ليه TajerBox؟</h2>
+      <div class="why">
+        <div class="tilt reveal"><span>💸</span><h3>على قدّ التاجر</h3><p>اشتراك ثابت من غير عمولة على مبيعاتك.</p></div>
+        <div class="tilt reveal"><span>⚡</span><h3>سريع</h3><p>صفحات خفيفة تفتح من الموبايل بسرعة.</p></div>
+        <div class="tilt reveal"><span>🛡️</span><h3>متابعة 24 ساعة</h3><p>متجرك تحت المتابعة طول اليوم.</p></div>
+        <div class="tilt reveal"><span>🔐</span><h3>بياناتك ملكك</h3><p>منتجاتك وعملاؤك بتوعك، وتاخد نسخة منهم وقت ما تحب.</p></div>
+      </div>
+    </section>
+
+    <section class="wrap" id="play">
+      <h2>لِمّ الطلبات في البوكس</h2>
+      <p>حرّك الماوس أو صباعك. عندك 20 ثانية.</p>
+      <p><strong>طلباتك: <output id="score">0</output></strong> | الوقت: <output id="left">20</output></p>
+      <div class="game" id="game">
+        <span class="drop" id="drop" aria-hidden="true">📦</span>
+        <div class="catcher" id="catcher">TajerBox</div>
+      </div>
+      <button type="button" class="btn" id="start">ابدأ اللعب</button>
+    </section>
+
+    <section class="band" id="join">
+      <div class="wrap join">
+        <h2>كن من أوائل تجار TajerBox</h2>
+        <p>سجّل بياناتك عشان تبقى من أول الناس معانا، وتستفيد <mark>بخصم كبير على الاشتراك</mark> أول ما نفتح.</p>
+        <form id="joinForm" novalidate>
+          <label for="name">الاسم</label>
+          <input id="name" autocomplete="name" maxlength="60">
+          <input id="website" class="trap" tabindex="-1" autocomplete="off" aria-hidden="true">
+          <label for="country">الدولة</label>
+          <select id="country"></select>
+          <div id="otherBox" hidden><label for="otherCountry">اكتب اسم دولتك</label><input id="otherCountry" maxlength="40"></div>
+          <label for="phone">رقم الموبايل</label>
+          <div class="row">
+            <div class="phone" dir="ltr"><span id="dial">+20</span><input id="phone" type="tel" inputmode="tel" autocomplete="tel-national"></div>
+            <button class="btn" type="submit">سجّل بياناتي</button>
+          </div>
+          <p class="msg" id="formMsg" aria-live="polite"></p>
+        <p class="note">بناخد بياناتك عشان نحجزلك مكانك ونبلغك بالإطلاق والخصم، ومش هنستخدمها في حاجة تانية.</p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="wrap">© <span id="year"></span> TajerBox</footer>
+  <script src="script.js"></script>
+</body>
+</html>
