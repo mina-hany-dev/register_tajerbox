@@ -69,7 +69,7 @@ $('#buy').addEventListener('click', () => {
 });
 
 // فورم التسجيل: حط هنا لينك Google Apps Script
-const SHEET_URL = 'https://script.google.com/macros/s/AKfycbyFvvyK96wp4XuwoqTEK-RKyNvSBesLMVKkUhvaFo7OYTxTs6LhF6hDZOK50vBuTaSt/exec';
+const SHEET_URL = 'https://script.google.com/macros/s/AKfycbwYiv7X8h98EJ6fsgyQAWvce1XvpdQa7hb7EoMyUnI4LssoxxVZcsHFEU5UpYBjaz1p/exec';
 
 $('#joinForm').addEventListener('submit', async (event) => {
   event.preventDefault();
